@@ -1,0 +1,9 @@
+{
+  "name": "Ciudad Viva - Urbanismo I",
+  "description": "Aplicación interactiva y generador de código Android Jetpack Compose para estudiantes de Urbanismo I.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
